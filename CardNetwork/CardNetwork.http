@@ -1,0 +1,6 @@
+@CardNetwork_HostAddress = http://localhost:5206
+
+GET {{CardNetwork_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
